@@ -1,0 +1,11 @@
+package-as: LeelDungeon
+
+ignore:
+  - README.md
+  - CHANGELOG.md
+  - tools
+  - "*.bak"
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
