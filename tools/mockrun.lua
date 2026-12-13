@@ -69,6 +69,9 @@ bit = { band = function(a, b) return 0 end, lshift = function(a, b) return a * 2
 if withLeel then rawset(_G, "LeelUI", { FONT = "x", db = { lang = "ko" }, DungeonToggle = function() end }) end
 issecretvalue = function() return false end
 
+-- 르엘 UI 저장 자료 흉내 (자료 옮기기 시험)
+LeelUIDB = { roll = { on = true }, black = { ["홍길동"] = { note = "먹튀", at = 1, met = 2 } }, rollLog = { { t = 1 } }, gear = {}, dungeon = { pick = "home" }, sunip = {}, lfgb = {}, bis = {} }
+
 local ns = {}
 local function load(file)
     local f, err = loadfile(file)
