@@ -90,7 +90,6 @@ E["저습지"] = "Wetlands"
 E["다른 탭 "] = "Other tab "
 E["모집은 그대로 두고 보드만 접어요 · 화면 위 알약에서 인원 · 시간 · 귓속말을 봐요"] = "Keeps your post up and folds the board into a small pill at the top of the screen (members · timer · whispers)"
 E["클릭: 보드 펼치기 · 오른쪽 클릭: 다시 올리기 · 끌어서 옮기기"] = "Click: open board · Right-click: repost · Drag to move"
-E["신청했어요. 파티장이 받아 주면 초대가 와요."] = "Applied. You'll get an invite if the leader accepts."
 E["공대"] = "Raid"
 E["공대 모집"] = "Raid forming"
 E["탱"] = "T"
@@ -109,6 +108,8 @@ E["아직 템을 몰라요 · 주사위에 뜨면 카드에서 맞춰요"] = "It
 E["오른쪽 클릭 = 맞춘 짝 지우기"] = "Right-click = forget this match"
 E["목록에 없는 템은 주사위 카드에 「%s」"] = "items not on the list show \"%s\" on the roll card"
 E["점선 칩 = 아직 템을 몰라요 · 주사위 카드의 「…수도 있어요」 를 누르면 맞춰요 (오른쪽 클릭 = 아니에요)"] = "Dashed chip = item unknown · click \"maybe\" on the roll card to confirm (right-click = no)"
+E["포에버 파티 찾기는 신청 대신 귓속말로 받아요. 채워 둔 말을 고쳐서 Enter를 누르면 파티장에게 가요."] = "WoW Forever's group finder has no applications, only whispers. Edit the message and press Enter to send it to the leader."
+E["파티장만 초대할 수 있어요. 귓속말로 물어봐 주세요."] = "Only the group leader can invite. Try a whisper instead."
 E["오른쪽 클릭"] = "Right click"
 E["전투가 끝나고 열어 주세요."] = "Please open this after combat."
 E["가시덩굴"] = "Thornvine"
@@ -214,6 +215,7 @@ P[#P + 1] = { "^지금 있는 곳 · (.+)$", "You are here · %1" }
 P[#P + 1] = { "^지금 · (.*)$", "Now · %1" }
 P[#P + 1] = { "^내 레벨 (%d+)$", "My level %1" }
 P[#P + 1] = { "^(%d+)개 포기$", "Abandon %1" }
+P[#P + 1] = { "^▶ 이제 이거: (.+)$", "▶ Next: %1" }
 P[#P + 1] = { "^레벨 (%d+)$", "Level %1" }
 P[#P + 1] = { "^(.-) · (%d+)번 자리$", "%1 · slot %2" }
 E["르엘 던전"] = "Leel Dungeon"; E["던전 · 파티 찾기 · 선입"] = "Dungeons · Group finder · Loot calls"
