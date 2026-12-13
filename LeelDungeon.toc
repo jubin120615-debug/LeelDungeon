@@ -3,7 +3,7 @@
 ## Notes: 르엘 던전: 던전 목록 · 우두머리별 드랍 · 파티 찾기 · 선입을 창 하나로.
 ## Notes-enUS: Leel Dungeon: dungeon list, boss drops, group finder and loot calls in one window.
 ## Author: 슈엘
-## Version: 0.2.0
+## Version: 0.2.1
 ## X-Curse-Project-ID: 1869818
 ## Category: 르엘 UI
 ## Group: LeelUI

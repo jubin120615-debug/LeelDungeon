@@ -112,6 +112,7 @@ E["목록에 없는 템은 주사위 카드에 「%s」"] = "items not on the li
 E["점선 칩 = 아직 템을 몰라요 · 주사위 카드의 「…수도 있어요」 를 누르면 맞춰요 (오른쪽 클릭 = 아니에요)"] = "Dashed chip = item unknown · click \"maybe\" on the roll card to confirm (right-click = no)"
 E["포에버 파티 찾기는 신청 대신 귓속말로 받아요. 채워 둔 말을 고쳐서 Enter를 누르면 파티장에게 가요."] = "WoW Forever's group finder has no applications, only whispers. Edit the message and press Enter to send it to the leader."
 E["파티장만 초대할 수 있어요. 귓속말로 물어봐 주세요."] = "Only the group leader can invite. Try a whisper instead."
+E["파티가 다 모여서 모집을 마쳤어요"] = "Your group is full, so recruiting has ended"
 E["오른쪽 클릭"] = "Right click"
 E["전투가 끝나고 열어 주세요."] = "Please open this after combat."
 E["가시덩굴"] = "Thornvine"
